@@ -295,7 +295,7 @@ explicit instruction.
    nothing measurable on either benchmark — α decides which unit is taken first, not
    which eight are taken. Default off; gating β and γ is the next thing to test.
    *Note 2026-09-26: the hit@k and IoU above scored every question, including 119 of 840 with no
-   usable gold interval, so they are understated (correction `4225b5c`, dated note in
+   usable gold interval, so they are understated (correction `8ad834b`, dated note in
    `lectqa_v2.md`); finding 12 re-measured on the usable intervals (hit@1 45.6 % without slides).*
    *Corrected 2026-11-12: this finding said "complementarity costs 13 pp of hit@3 at every
    difficulty (68.1 → 55.4) because it spends slots on frame OCR while the gold interval is
@@ -314,7 +314,7 @@ explicit instruction.
    quality and BM25 matching, not about finding the right 15 seconds. Keep
    `ingest.audio_segmentation: sentence` (it costs nothing), but do not claim it as a
    retrieval gain.
-   *Note 2026-09-26: the same understatement applies to this table (`4225b5c`); the
+   *Note 2026-09-26: the same understatement applies to this table (`8ad834b`); the
    sentence-vs-fixed columns are scored on the same questions, so the comparison is paired; the
    absolute values are understated and were not re-measured.*
 10. *Superseded 2026-09-23 by the dataset policy (no extended dataset).* **Extended-dataset selection criterion** (priority vi): **low redundancy**
@@ -509,7 +509,7 @@ explicit instruction.
      - *Frames.* We read frame text from 320 px representative frames, one per dHash
        segment, after a 3× upscale. MaViLS reads full-resolution frames at each sentence
        timestamp. Sentence-time frames (task item 2) were skipped because the videos are no
-       longer available. *Superseded 2026-09-24 (commit `0a049ee`): the videos were recovered and
+       longer available. *Superseded 2026-09-24 (commit `13e8603`): the videos were recovered and
        sentence-time frames were used in finding 16.*
      - *Their numbers.* The 0.80 is their published per-lecture figures, decoded by their
        DP; ours use our DP.
@@ -913,9 +913,9 @@ the bugs they surfaced: `docs/pilot01_history.md`.
   `tests/regression/pilot01_questions.jsonl`, judge gpt-4.1-mini, verified 2026-09-21) is
   the reference: 25 questions, 69 gold locators, 4 cross-modal (3 split + 1 deictic).
   DESIGN.md had said 24 / 71 / 5. Those figures come from the first verification (commit
-  03213ed, 2026-09-20), judged by gpt-5.4, the answerer itself. That run kept 76 gold
+  f6f1b72, 2026-09-20), judged by gpt-5.4, the answerer itself. That run kept 76 gold
   *units*, which collapse to 71 *locators* in the regression file because several units
-  share a page. The separate-judge change (commit 187fc27) regenerated the gold, but
+  share a page. The separate-judge change (commit 74a70f7) regenerated the gold, but
   *Priority order* (i) and *Standing instruments* were not updated. That is the drift.
   Both are now corrected. Unit counts (report) and locator counts (regression file) are
   different quantities; name which one a number is. In the current gold they coincide: 69 units

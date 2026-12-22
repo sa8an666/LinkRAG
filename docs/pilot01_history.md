@@ -4,7 +4,7 @@ Narrative record of the pilot corpus work, moved out of `DESIGN.md` on 2026-09-2
 when the project's comparison targets were repositioned (see `DESIGN.md`,
 "Targets"). Nothing here was edited in the move; section order is preserved.
 Numbers refer to the corpus and gold set as they stood at tag `v0-pilot`
-(commit d89cd5f). Binding rules that grew out of these episodes -- measurement
+(commit 643ba19). Binding rules that grew out of these episodes -- measurement
 rules, execution rule, rejected approaches -- stay in `DESIGN.md`.
 
 Corpus: Hsieh et al., *Focus*, OSDI '18 -- 22.9-min talk audio, 27-slide deck,
@@ -187,7 +187,7 @@ detection recall **3/5 = 60%**, and **0 false positives** on the slide-24 known
 negative. All six scorable pairs are tier 3, so this evaluation says nothing about
 whether tiering helps. **The binding constraint is figure extraction, not deixis.**
 
-*Superseded (commit `ee04859`, 2026-09-07, after deck-figure clustering): 8 scorable windows,
+*Superseded (commit `492f5eb`, 2026-09-07, after deck-figure clustering): 8 scorable windows,
 precision 12/15 = 80 %, recall 12/14 = 86 %, tiers 2 and 3 both at 80 %
 (`reports/deictic_eval_pilot01.md`). The 6/6 and 3/5 above are the pre-clustering evaluation.*
 

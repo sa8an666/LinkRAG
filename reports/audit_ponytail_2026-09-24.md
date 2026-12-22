@@ -1,6 +1,6 @@
 # Ponytail audit — 2026-09-24 (read-only, written before any edit)
 
-Scope: `src/linkrag/**`, `scripts/**` and `configs/default.yaml` at commit `181f171`. The other
+Scope: `src/linkrag/**`, `scripts/**` and `configs/default.yaml` at commit `37447c9`. The other
 session's uncommitted edits (tqdm bars, popup) are not part of this audit and are not touched.
 
 Method:
@@ -11,7 +11,7 @@ Method:
 - every function name defined more than once, with the bodies compared;
 - the section-C items of `reports/audit_phase4.md` rechecked.
 
-Line numbers refer to `181f171`.
+Line numbers refer to `37447c9`.
 
 **Keep rule.** A recorded ablation branch or an intake/eval instrument stays even when the default path
 never calls it. The KEEP list is below the candidates.
