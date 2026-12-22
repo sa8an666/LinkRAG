@@ -1,6 +1,6 @@
 # LinkRAG
 
-> Rakshit Panwar ([@sa8an666](https://github.com/sa8an666)) and Krish Pandit ([@m1ssmee](https://github.com/m1ssmee)) worked on this project together. This is Rakshit's copy; the original repository is [m1ssmee/LinkRAG](https://github.com/m1ssmee/LinkRAG). Rakshit was added as co-author to the shared commits afterwards, so commit hashes differ from the original.
+> Rakshit Panwar ([@sa8an666](https://github.com/sa8an666)) and Krish Pandit ([@m1ssmee](https://github.com/m1ssmee)) worked on this project together.
 
 LinkRAG is a question-answering chatbot over a mixed corpus of documents (PDF/DOCX),
 images (diagrams, scanned notes) and audio (lecture recordings), built on
